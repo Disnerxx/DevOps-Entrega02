@@ -16,7 +16,7 @@ jobs:
     - name: Configurar o Python no servidor do GitHub
       uses: actions/setup-python@v5
       with:
-        python-python-version: '3.12'
+        python-version: '3.12'
 
     - name: Instalar dependências da aplicação
       run: |
